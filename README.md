@@ -1,0 +1,1 @@
+![Navigation Map](ВЕРОНИЧКА.drawio.svg)
